@@ -2,6 +2,14 @@
  <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- พรีวิวสำหรับ Social Media -->
+  <meta property="og:title" content="Login | Kuy">
+  <meta property="og:description" content="อยากรู้อะไรหรอหื้มม :3 💖">
+  <meta property="og:image" content="https://i.postimg.cc/ZKppQytj/20250806-180912.jpg">
+  <meta property="og:url" content="https://xvgwioop.github.io/gase/">
+  <meta property="og:type" content="website">
+
   <title>Login | Kuy</title>
   <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -114,7 +122,7 @@
     <div class="login-box hidden" id="imageBox">
       <h2>Hi na hub เกกกกกกกกกกกก🌸</h2>
       <div class="image-container">
-        <img src="https://i.postimg.cc/QCYM59Dw/images-4.jpg" alt="My Image">
+        <img src="https://i.postimg.cc/QtGQB9GK/96860aa9c59ea670321f1d14aebd6f1c.jpg" alt="My Image">
       </div>
     </div>
   </div>
